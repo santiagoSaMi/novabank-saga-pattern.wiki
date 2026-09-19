@@ -1,5 +1,5 @@
 <html><head></head><body><h1>Implementación del Patrón Saga Bancario en NovaBank International</h1>
-<p><strong>Integrantes:</strong> Josue David Sarmiento Angulo y Santiago Sabogal Millan</p>
+<p><strong>Integrantes:</strong> Josue David Sarmiento Guarnizo y Santiago Sabogal Millan</p>
 <p><strong>Informe técnico académico</strong> · Orquestación, coreografía, compensaciones y observabilidad
 Taller de Arquitectura de Software Distribuida y Sistemas Transaccionales
 Análisis del proyecto <code>saga-bank-workshop</code> · Septiembre de 2026</p>
